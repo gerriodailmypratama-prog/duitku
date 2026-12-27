@@ -1,5 +1,5 @@
 /* Duitku Service Worker - offline first */
-const VERSION = 'duitku-v1.0.1';
+const VERSION = 'duitku-v1.0.2';
 const PRECACHE = VERSION + '-precache';
 const RUNTIME = VERSION + '-runtime';
 
@@ -11,6 +11,7 @@ const PRECACHE_URLS = [
   './ui.js',
   './charts.js',
   './app.js',
+  './update-banner.js',
   './manifest.json',
   './offline.html',
   './icons/icon.svg'

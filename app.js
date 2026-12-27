@@ -39,12 +39,7 @@
 
     // FAB
     $('#fab').addEventListener('click', () => openTransactionSheet());
-    // Update SW
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.addEventListener('controllerchange', () => {
-        toast('App diperbarui — refresh untuk versi terbaru');
-      });
-    }
+    // Pop-up versi baru sekarang diurus update-banner.js (kartu + tombol Update).
   }
 
   // ---------- THEME ----------
